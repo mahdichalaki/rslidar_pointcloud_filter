@@ -54,6 +54,9 @@ This package requires the following dependencies:
 
 - **ROS2 (Humble or later)**
 - **PCL (Point Cloud Library)**
+    ```
+    sudo apt-get install libpcl-dev
+    ```
 - **pcl_conversions**
 - **sensor_msgs**
 - **rclcpp**
